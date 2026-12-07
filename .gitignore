@@ -1,0 +1,10 @@
+# Server-only config (DB credentials, secret)
+site-upload/config.php
+# Uploaded product images live on the server only
+site-upload/uploads/*
+!site-upload/uploads/.htaccess
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.zip
